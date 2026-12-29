@@ -57,14 +57,24 @@ index in `atlas/`.
 
 ## Build output
 
-| File in `dist/`                        | Contents                                        |
-| -------------------------------------- | ----------------------------------------------- |
-| `manifest.json`                        | Copied unchanged                                |
-| `atlas/moonbell_vale_atlas.<hash>.png` | The atlas. The name holds part of its SHA-256   |
-| `asset-index.json`                     | Each asset key with its file and atlas position |
+| File in `dist/`                        | Contents                                                                                       |
+| -------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `manifest.json`                        | Copied unchanged                                                                               |
+| `atlas/moonbell_vale_atlas.<hash>.png` | The atlas with the corrections below, so not an exact copy. The name holds part of its SHA-256 |
+| `asset-index.json`                     | Each asset key with its file and atlas position                                                |
 
-Paths are relative, and the same input always gives the same bytes. The version in the index comes
-from `package.json`.
+Paths are relative, and the same input gives the same bytes on one machine. The version in the index
+comes from `package.json`.
+
+## Corrected pictures
+
+The build changes the 12 side pictures of the player, `player_v1_left` to `player_v6_right`, in the
+built atlas. The files in `originals/` stay as supplied. In the supplied pictures the face looks away
+from the way of walking and the eye cannot be seen. So each side picture starts from the supplied
+picture of the other side, its eye is painted in the skin colour, and a new eye is painted one pixel
+further in. Keys and positions do not change, and every other picture is copied pixel for pixel. The
+rule is in `scripts/lib/corrections.ts`. The build stops, and writes nothing, if a picture it starts
+from is not what the rule expects (V-10).
 
 ## Validation
 
