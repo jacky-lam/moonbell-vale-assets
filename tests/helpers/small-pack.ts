@@ -1,17 +1,9 @@
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
-import { crc32, deflateSync } from 'node:zlib';
+import { deflateSync } from 'node:zlib';
 import { listFiles, readBytes, sha256 } from '../../scripts/lib/files.js';
-
-function chunk(type: string, data: Buffer): Buffer {
-  const body = Buffer.concat([Buffer.from(type, 'latin1'), data]);
-  const length = Buffer.alloc(4);
-  length.writeUInt32BE(data.length);
-  const crc = Buffer.alloc(4);
-  crc.writeUInt32BE(crc32(body));
-  return Buffer.concat([length, body, crc]);
-}
+import { encodeRgba, pngChunk } from '../../scripts/lib/png.js';
 
 /** A real, blank PNG. Colour type 6 is RGBA and 2 is RGB. */
 export function makePng(width: number, height: number, bitDepth = 8, colourType = 6): Buffer {
@@ -24,9 +16,9 @@ export function makePng(width: number, height: number, bitDepth = 8, colourType 
   const rowBytes = 1 + width * channels * (bitDepth / 8);
   return Buffer.concat([
     Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]),
-    chunk('IHDR', header),
-    chunk('IDAT', deflateSync(Buffer.alloc(rowBytes * height))),
-    chunk('IEND', Buffer.alloc(0)),
+    pngChunk('IHDR', header),
+    pngChunk('IDAT', deflateSync(Buffer.alloc(rowBytes * height))),
+    pngChunk('IEND', Buffer.alloc(0)),
   ]);
 }
 
@@ -85,6 +77,50 @@ export function createSmallPack(): SmallPack {
     'items/one.png': smallRect(0),
     'items/two.png': smallRect(16),
   });
+  pack.seal();
+  return pack;
+}
+
+export const EYE = [0x14, 0x14, 0x1c, 0xff];
+export const SKIN = [0xff, 0xd6, 0xaa, 0xff];
+
+/** A pixel of one of the side pictures, to draw differently. */
+export interface Spoil {
+  key: string;
+  x: number;
+  y: number;
+  colour: number[];
+}
+
+/**
+ * A pack with the 12 side pictures that the build corrects, each with the row of the face as it is
+ * supplied: skin, and an eye against the far end.
+ */
+export function createPlayerPack(spoil?: Spoil, without?: string): SmallPack {
+  const pack = new SmallPack();
+  const keys = [1, 2, 3, 4, 5, 6]
+    .flatMap((version) => [`player_v${String(version)}_left`, `player_v${String(version)}_right`])
+    .filter((key) => key !== without);
+  const atlas = { width: 512, height: 672, pixels: Buffer.alloc(512 * 672 * 4) };
+  const paint = (index: number, x: number, y: number, colour: number[]): void => {
+    atlas.pixels.set(colour, (y * atlas.width + index * 16 + x) * 4);
+  };
+
+  keys.forEach((key, index) => {
+    const left = key.endsWith('_left');
+    for (let x = 5; x <= 10; x += 1) paint(index, x, 6, x === (left ? 5 : 10) ? EYE : SKIN);
+    if (spoil?.key === key) paint(index, spoil.x, spoil.y, spoil.colour);
+    pack.write(`originals/player/${key}.png`, makePng(16, 16));
+  });
+  pack.writeJson(
+    'originals/manifest.json',
+    keys.map((key) => smallRow(key, { asset_key: key, file: `player/${key}.png` })),
+  );
+  pack.write('originals/atlas/moonbell_vale_atlas.png', encodeRgba(atlas));
+  pack.writeJson(
+    'originals/atlas/atlas_index.json',
+    Object.fromEntries(keys.map((key, index) => [`player/${key}.png`, smallRect(index * 16)])),
+  );
   pack.seal();
   return pack;
 }
