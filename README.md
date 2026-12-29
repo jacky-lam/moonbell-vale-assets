@@ -25,9 +25,22 @@ npm run build
 | --------------------------------------- | ---------------------------------- |
 | `npm run validate`                      | Checks the artwork and manifest    |
 | `npm run build`                         | Validates, then writes `dist/`     |
+| `npm run serve`                         | Serves `dist/` on port 5174        |
 | `npm test`                              | Runs the tests                     |
 | `npm run typecheck`, `lint`, `lint:fix` | Type and code checks               |
 | `npm run format`, `format:check`        | Formats the code, or checks format |
+
+## Serving the files locally
+
+```bash
+npm run build
+npm run serve
+```
+
+The files are then at `http://127.0.0.1:5174`, for example
+`http://127.0.0.1:5174/asset-index.json`. Pages from other addresses may load them. The port is
+fixed, so the command fails if something else uses it. To reach the server from another device on your
+own network, use `npm run serve -- --host 0.0.0.0`.
 
 ## Layout
 
