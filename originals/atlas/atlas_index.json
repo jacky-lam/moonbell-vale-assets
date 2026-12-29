@@ -1,0 +1,8024 @@
+{
+ "colour/berry_red_dye_bottle.png": {
+  "x": 0,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "colour/berry_red_paint_tin.png": {
+  "x": 16,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "colour/black_paint_tin.png": {
+  "x": 32,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "colour/leaf_green_dye_bottle.png": {
+  "x": 48,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "colour/leaf_green_paint_tin.png": {
+  "x": 64,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "colour/mixed_orange_dye_bottle.png": {
+  "x": 80,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "colour/mixed_orange_paint_tin.png": {
+  "x": 96,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "colour/mixed_pink_dye_bottle.png": {
+  "x": 112,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "colour/mixed_pink_paint_tin.png": {
+  "x": 128,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "colour/mixed_purple_dye_bottle.png": {
+  "x": 144,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "colour/mixed_purple_paint_tin.png": {
+  "x": 160,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "colour/mixed_teal_dye_bottle.png": {
+  "x": 176,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "colour/mixed_teal_paint_tin.png": {
+  "x": 192,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "colour/sky_blue_dye_bottle.png": {
+  "x": 208,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "colour/sky_blue_paint_tin.png": {
+  "x": 224,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "colour/sun_yellow_dye_bottle.png": {
+  "x": 240,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "colour/sun_yellow_paint_tin.png": {
+  "x": 256,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "colour/white_paint_tin.png": {
+  "x": 272,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/acorn_squirrel.png": {
+  "x": 288,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/acorn_squirrel_baby_bright.png": {
+  "x": 304,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/acorn_squirrel_egg.png": {
+  "x": 320,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/acorn_squirrel_elder_bright.png": {
+  "x": 336,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/acorn_squirrel_elder_grumpy.png": {
+  "x": 352,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/acorn_squirrel_grown_grumpy.png": {
+  "x": 368,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/amber_scorpion.png": {
+  "x": 384,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/amber_scorpion_baby_bright.png": {
+  "x": 400,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/amber_scorpion_egg.png": {
+  "x": 416,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/amber_scorpion_elder_bright.png": {
+  "x": 432,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/amber_scorpion_elder_grumpy.png": {
+  "x": 448,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/amber_scorpion_grown_grumpy.png": {
+  "x": 464,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/anchor_octopus.png": {
+  "x": 480,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/anchor_octopus_baby_bright.png": {
+  "x": 496,
+  "y": 0,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/anchor_octopus_egg.png": {
+  "x": 0,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/anchor_octopus_elder_bright.png": {
+  "x": 16,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/anchor_octopus_elder_grumpy.png": {
+  "x": 32,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/anchor_octopus_grown_grumpy.png": {
+  "x": 48,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/bamboobear.png": {
+  "x": 64,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/bamboobear_baby_bright.png": {
+  "x": 80,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/bamboobear_egg.png": {
+  "x": 96,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/bamboobear_elder_bright.png": {
+  "x": 112,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/bamboobear_elder_grumpy.png": {
+  "x": 128,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/bamboobear_grown_grumpy.png": {
+  "x": 144,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/barkback_tortoise.png": {
+  "x": 160,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/barkback_tortoise_baby_bright.png": {
+  "x": 176,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/barkback_tortoise_egg.png": {
+  "x": 192,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/barkback_tortoise_elder_bright.png": {
+  "x": 208,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/barkback_tortoise_elder_grumpy.png": {
+  "x": 224,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/barkback_tortoise_grown_grumpy.png": {
+  "x": 240,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/beaver_builder.png": {
+  "x": 256,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/beaver_builder_baby_bright.png": {
+  "x": 272,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/beaver_builder_egg.png": {
+  "x": 288,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/beaver_builder_elder_bright.png": {
+  "x": 304,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/beaver_builder_elder_grumpy.png": {
+  "x": 320,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/beaver_builder_grown_grumpy.png": {
+  "x": 336,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/bramble_bunny.png": {
+  "x": 352,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/bramble_bunny_baby_bright.png": {
+  "x": 368,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/bramble_bunny_egg.png": {
+  "x": 384,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/bramble_bunny_elder_bright.png": {
+  "x": 400,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/bramble_bunny_elder_grumpy.png": {
+  "x": 416,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/bramble_bunny_grown_grumpy.png": {
+  "x": 432,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/bubble_turtle.png": {
+  "x": 448,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/bubble_turtle_baby_bright.png": {
+  "x": 464,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/bubble_turtle_egg.png": {
+  "x": 480,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/bubble_turtle_elder_bright.png": {
+  "x": 496,
+  "y": 16,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/bubble_turtle_elder_grumpy.png": {
+  "x": 0,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/bubble_turtle_grown_grumpy.png": {
+  "x": 16,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/cactus_camel_calf.png": {
+  "x": 32,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/cactus_camel_calf_baby_bright.png": {
+  "x": 48,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/cactus_camel_calf_egg.png": {
+  "x": 64,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/cactus_camel_calf_elder_bright.png": {
+  "x": 80,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/cactus_camel_calf_elder_grumpy.png": {
+  "x": 96,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/cactus_camel_calf_grown_grumpy.png": {
+  "x": 112,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/canopy_imp.png": {
+  "x": 128,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/canopy_imp_baby_bright.png": {
+  "x": 144,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/canopy_imp_egg.png": {
+  "x": 160,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/canopy_imp_elder_bright.png": {
+  "x": 176,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/canopy_imp_elder_grumpy.png": {
+  "x": 192,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/canopy_imp_grown_grumpy.png": {
+  "x": 208,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/city_pigeon_postbird.png": {
+  "x": 224,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/city_pigeon_postbird_baby_bright.png": {
+  "x": 240,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/city_pigeon_postbird_egg.png": {
+  "x": 256,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/city_pigeon_postbird_elder_bright.png": {
+  "x": 272,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/city_pigeon_postbird_elder_grumpy.png": {
+  "x": 288,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/city_pigeon_postbird_grown_grumpy.png": {
+  "x": 304,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/cloud_lamb.png": {
+  "x": 320,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/cloud_lamb_baby_bright.png": {
+  "x": 336,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/cloud_lamb_egg.png": {
+  "x": 352,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/cloud_lamb_elder_bright.png": {
+  "x": 368,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/cloud_lamb_elder_grumpy.png": {
+  "x": 384,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/cloud_lamb_grown_grumpy.png": {
+  "x": 400,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/coral_seahorse.png": {
+  "x": 416,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/coral_seahorse_baby_bright.png": {
+  "x": 432,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/coral_seahorse_egg.png": {
+  "x": 448,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/coral_seahorse_elder_bright.png": {
+  "x": 464,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/coral_seahorse_elder_grumpy.png": {
+  "x": 480,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/coral_seahorse_grown_grumpy.png": {
+  "x": 496,
+  "y": 32,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/crag_eagle_chick.png": {
+  "x": 0,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/crag_eagle_chick_baby_bright.png": {
+  "x": 16,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/crag_eagle_chick_egg.png": {
+  "x": 32,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/crag_eagle_chick_elder_bright.png": {
+  "x": 48,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/crag_eagle_chick_elder_grumpy.png": {
+  "x": 64,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/crag_eagle_chick_grown_grumpy.png": {
+  "x": 80,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/crystal_mole.png": {
+  "x": 96,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/crystal_mole_baby_bright.png": {
+  "x": 112,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/crystal_mole_egg.png": {
+  "x": 128,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/crystal_mole_elder_bright.png": {
+  "x": 144,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/crystal_mole_elder_grumpy.png": {
+  "x": 160,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/crystal_mole_grown_grumpy.png": {
+  "x": 176,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/current_eel_pup.png": {
+  "x": 192,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/current_eel_pup_baby_bright.png": {
+  "x": 208,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/current_eel_pup_egg.png": {
+  "x": 224,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/current_eel_pup_elder_bright.png": {
+  "x": 240,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/current_eel_pup_elder_grumpy.png": {
+  "x": 256,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/current_eel_pup_grown_grumpy.png": {
+  "x": 272,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/dune_fennec.png": {
+  "x": 288,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/dune_fennec_baby_bright.png": {
+  "x": 304,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/dune_fennec_egg.png": {
+  "x": 320,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/dune_fennec_elder_bright.png": {
+  "x": 336,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/dune_fennec_elder_grumpy.png": {
+  "x": 352,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/dune_fennec_grown_grumpy.png": {
+  "x": 368,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/ember_imp.png": {
+  "x": 384,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/ember_imp_baby_bright.png": {
+  "x": 400,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/ember_imp_egg.png": {
+  "x": 416,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/ember_imp_elder_bright.png": {
+  "x": 432,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/ember_imp_elder_grumpy.png": {
+  "x": 448,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/ember_imp_grown_grumpy.png": {
+  "x": 464,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/frostfox.png": {
+  "x": 480,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/frostfox_baby_bright.png": {
+  "x": 496,
+  "y": 48,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/frostfox_egg.png": {
+  "x": 0,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/frostfox_elder_bright.png": {
+  "x": 16,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/frostfox_elder_grumpy.png": {
+  "x": 32,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/frostfox_grown_grumpy.png": {
+  "x": 48,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/glow_bat.png": {
+  "x": 64,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/glow_bat_baby_bright.png": {
+  "x": 80,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/glow_bat_egg.png": {
+  "x": 96,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/glow_bat_elder_bright.png": {
+  "x": 112,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/glow_bat_elder_grumpy.png": {
+  "x": 128,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/glow_bat_grown_grumpy.png": {
+  "x": 144,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/honeycub.png": {
+  "x": 160,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/honeycub_baby_bright.png": {
+  "x": 176,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/honeycub_egg.png": {
+  "x": 192,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/honeycub_elder_bright.png": {
+  "x": 208,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/honeycub_elder_grumpy.png": {
+  "x": 224,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/honeycub_grown_grumpy.png": {
+  "x": 240,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/kelp_seal.png": {
+  "x": 256,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/kelp_seal_baby_bright.png": {
+  "x": 272,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/kelp_seal_egg.png": {
+  "x": 288,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/kelp_seal_elder_bright.png": {
+  "x": 304,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/kelp_seal_elder_grumpy.png": {
+  "x": 320,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/kelp_seal_grown_grumpy.png": {
+  "x": 336,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/lantern_angler_pup.png": {
+  "x": 352,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/lantern_angler_pup_baby_bright.png": {
+  "x": 368,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/lantern_angler_pup_egg.png": {
+  "x": 384,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/lantern_angler_pup_elder_bright.png": {
+  "x": 400,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/lantern_angler_pup_elder_grumpy.png": {
+  "x": 416,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/lantern_angler_pup_grown_grumpy.png": {
+  "x": 432,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/lantern_moth.png": {
+  "x": 448,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/lantern_moth_baby_bright.png": {
+  "x": 464,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/lantern_moth_egg.png": {
+  "x": 480,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/lantern_moth_elder_bright.png": {
+  "x": 496,
+  "y": 64,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/lantern_moth_elder_grumpy.png": {
+  "x": 0,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/lantern_moth_grown_grumpy.png": {
+  "x": 16,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/lotus_frog.png": {
+  "x": 32,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/lotus_frog_baby_bright.png": {
+  "x": 48,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/lotus_frog_egg.png": {
+  "x": 64,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/lotus_frog_elder_bright.png": {
+  "x": 80,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/lotus_frog_elder_grumpy.png": {
+  "x": 96,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/lotus_frog_grown_grumpy.png": {
+  "x": 112,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mirage_hare.png": {
+  "x": 128,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mirage_hare_baby_bright.png": {
+  "x": 144,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mirage_hare_egg.png": {
+  "x": 160,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mirage_hare_elder_bright.png": {
+  "x": 176,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mirage_hare_elder_grumpy.png": {
+  "x": 192,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mirage_hare_grown_grumpy.png": {
+  "x": 208,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mist_heron.png": {
+  "x": 224,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mist_heron_baby_bright.png": {
+  "x": 240,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mist_heron_egg.png": {
+  "x": 256,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mist_heron_elder_bright.png": {
+  "x": 272,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mist_heron_elder_grumpy.png": {
+  "x": 288,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mist_heron_grown_grumpy.png": {
+  "x": 304,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/moon_moth.png": {
+  "x": 320,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/moon_moth_baby_bright.png": {
+  "x": 336,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/moon_moth_egg.png": {
+  "x": 352,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/moon_moth_elder_bright.png": {
+  "x": 368,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/moon_moth_elder_grumpy.png": {
+  "x": 384,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/moon_moth_grown_grumpy.png": {
+  "x": 400,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mossback_hedgehog.png": {
+  "x": 416,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mossback_hedgehog_baby_bright.png": {
+  "x": 432,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mossback_hedgehog_egg.png": {
+  "x": 448,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mossback_hedgehog_elder_bright.png": {
+  "x": 464,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mossback_hedgehog_elder_grumpy.png": {
+  "x": 480,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mossback_hedgehog_grown_grumpy.png": {
+  "x": 496,
+  "y": 80,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mudskipper_pup.png": {
+  "x": 0,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mudskipper_pup_baby_bright.png": {
+  "x": 16,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mudskipper_pup_egg.png": {
+  "x": 32,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mudskipper_pup_elder_bright.png": {
+  "x": 48,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mudskipper_pup_elder_grumpy.png": {
+  "x": 64,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mudskipper_pup_grown_grumpy.png": {
+  "x": 80,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mushroom_sprite.png": {
+  "x": 96,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mushroom_sprite_baby_bright.png": {
+  "x": 112,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mushroom_sprite_egg.png": {
+  "x": 128,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mushroom_sprite_elder_bright.png": {
+  "x": 144,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mushroom_sprite_elder_grumpy.png": {
+  "x": 160,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/mushroom_sprite_grown_grumpy.png": {
+  "x": 176,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/ninja_shadow_cat.png": {
+  "x": 192,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/ninja_shadow_cat_baby_bright.png": {
+  "x": 208,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/ninja_shadow_cat_egg.png": {
+  "x": 224,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/ninja_shadow_cat_elder_bright.png": {
+  "x": 240,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/ninja_shadow_cat_elder_grumpy.png": {
+  "x": 256,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/ninja_shadow_cat_grown_grumpy.png": {
+  "x": 272,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/oasis_heron.png": {
+  "x": 288,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/oasis_heron_baby_bright.png": {
+  "x": 304,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/oasis_heron_egg.png": {
+  "x": 320,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/oasis_heron_elder_bright.png": {
+  "x": 336,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/oasis_heron_elder_grumpy.png": {
+  "x": 352,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/oasis_heron_grown_grumpy.png": {
+  "x": 368,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/palace_koi.png": {
+  "x": 384,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/palace_koi_baby_bright.png": {
+  "x": 400,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/palace_koi_egg.png": {
+  "x": 416,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/palace_koi_elder_bright.png": {
+  "x": 432,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/palace_koi_elder_grumpy.png": {
+  "x": 448,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/palace_koi_grown_grumpy.png": {
+  "x": 464,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pearl_oyster_sprite.png": {
+  "x": 480,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pearl_oyster_sprite_baby_bright.png": {
+  "x": 496,
+  "y": 96,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pearl_oyster_sprite_egg.png": {
+  "x": 0,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pearl_oyster_sprite_elder_bright.png": {
+  "x": 16,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pearl_oyster_sprite_elder_grumpy.png": {
+  "x": 32,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pearl_oyster_sprite_grown_grumpy.png": {
+  "x": 48,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pebble_goat.png": {
+  "x": 64,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pebble_goat_baby_bright.png": {
+  "x": 80,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pebble_goat_egg.png": {
+  "x": 96,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pebble_goat_elder_bright.png": {
+  "x": 112,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pebble_goat_elder_grumpy.png": {
+  "x": 128,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pebble_goat_grown_grumpy.png": {
+  "x": 144,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pepper_parrot.png": {
+  "x": 160,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pepper_parrot_baby_bright.png": {
+  "x": 176,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pepper_parrot_egg.png": {
+  "x": 192,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pepper_parrot_elder_bright.png": {
+  "x": 208,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pepper_parrot_elder_grumpy.png": {
+  "x": 224,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pepper_parrot_grown_grumpy.png": {
+  "x": 240,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/petalcat.png": {
+  "x": 256,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/petalcat_baby_bright.png": {
+  "x": 272,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/petalcat_egg.png": {
+  "x": 288,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/petalcat_elder_bright.png": {
+  "x": 304,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/petalcat_elder_grumpy.png": {
+  "x": 320,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/petalcat_grown_grumpy.png": {
+  "x": 336,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pine_marten.png": {
+  "x": 352,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pine_marten_baby_bright.png": {
+  "x": 368,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pine_marten_egg.png": {
+  "x": 384,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pine_marten_elder_bright.png": {
+  "x": 400,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pine_marten_elder_grumpy.png": {
+  "x": 416,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/pine_marten_grown_grumpy.png": {
+  "x": 432,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/portal_slime.png": {
+  "x": 448,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/portal_slime_baby_bright.png": {
+  "x": 464,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/portal_slime_egg.png": {
+  "x": 480,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/portal_slime_elder_bright.png": {
+  "x": 496,
+  "y": 112,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/portal_slime_elder_grumpy.png": {
+  "x": 0,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/portal_slime_grown_grumpy.png": {
+  "x": 16,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/quartz_ram.png": {
+  "x": 32,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/quartz_ram_baby_bright.png": {
+  "x": 48,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/quartz_ram_egg.png": {
+  "x": 64,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/quartz_ram_elder_bright.png": {
+  "x": 80,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/quartz_ram_elder_grumpy.png": {
+  "x": 96,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/quartz_ram_grown_grumpy.png": {
+  "x": 112,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/rainfrog_bard.png": {
+  "x": 128,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/rainfrog_bard_baby_bright.png": {
+  "x": 144,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/rainfrog_bard_egg.png": {
+  "x": 160,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/rainfrog_bard_elder_bright.png": {
+  "x": 176,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/rainfrog_bard_elder_grumpy.png": {
+  "x": 192,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/rainfrog_bard_grown_grumpy.png": {
+  "x": 208,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/reed_otter.png": {
+  "x": 224,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/reed_otter_baby_bright.png": {
+  "x": 240,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/reed_otter_egg.png": {
+  "x": 256,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/reed_otter_elder_bright.png": {
+  "x": 272,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/reed_otter_elder_grumpy.png": {
+  "x": 288,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/reed_otter_grown_grumpy.png": {
+  "x": 304,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/silkspinner.png": {
+  "x": 320,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/silkspinner_baby_bright.png": {
+  "x": 336,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/silkspinner_egg.png": {
+  "x": 352,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/silkspinner_elder_bright.png": {
+  "x": 368,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/silkspinner_elder_grumpy.png": {
+  "x": 384,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/silkspinner_grown_grumpy.png": {
+  "x": 400,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/snowball_yeti_cub.png": {
+  "x": 416,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/snowball_yeti_cub_baby_bright.png": {
+  "x": 432,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/snowball_yeti_cub_egg.png": {
+  "x": 448,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/snowball_yeti_cub_elder_bright.png": {
+  "x": 464,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/snowball_yeti_cub_elder_grumpy.png": {
+  "x": 480,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/snowball_yeti_cub_grown_grumpy.png": {
+  "x": 496,
+  "y": 128,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/sproutfox.png": {
+  "x": 0,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/sproutfox_baby_bright.png": {
+  "x": 16,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/sproutfox_egg.png": {
+  "x": 32,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/sproutfox_elder_bright.png": {
+  "x": 48,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/sproutfox_elder_grumpy.png": {
+  "x": 64,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/sproutfox_grown_grumpy.png": {
+  "x": 80,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/starfinch.png": {
+  "x": 96,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/starfinch_baby_bright.png": {
+  "x": 112,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/starfinch_egg.png": {
+  "x": 128,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/starfinch_elder_bright.png": {
+  "x": 144,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/starfinch_elder_grumpy.png": {
+  "x": 160,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/starfinch_grown_grumpy.png": {
+  "x": 176,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/stone_golem_pup.png": {
+  "x": 192,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/stone_golem_pup_baby_bright.png": {
+  "x": 208,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/stone_golem_pup_egg.png": {
+  "x": 224,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/stone_golem_pup_elder_bright.png": {
+  "x": 240,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/stone_golem_pup_elder_grumpy.png": {
+  "x": 256,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/stone_golem_pup_grown_grumpy.png": {
+  "x": 272,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/storm_dragonet.png": {
+  "x": 288,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/storm_dragonet_baby_bright.png": {
+  "x": 304,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/storm_dragonet_egg.png": {
+  "x": 320,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/storm_dragonet_elder_bright.png": {
+  "x": 336,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/storm_dragonet_elder_grumpy.png": {
+  "x": 352,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/storm_dragonet_grown_grumpy.png": {
+  "x": 368,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/sunbaked_armadillo.png": {
+  "x": 384,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/sunbaked_armadillo_baby_bright.png": {
+  "x": 400,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/sunbaked_armadillo_egg.png": {
+  "x": 416,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/sunbaked_armadillo_elder_bright.png": {
+  "x": 432,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/sunbaked_armadillo_elder_grumpy.png": {
+  "x": 448,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/sunbaked_armadillo_grown_grumpy.png": {
+  "x": 464,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/tea_house_tanuki.png": {
+  "x": 480,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/tea_house_tanuki_baby_bright.png": {
+  "x": 496,
+  "y": 144,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/tea_house_tanuki_egg.png": {
+  "x": 0,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/tea_house_tanuki_elder_bright.png": {
+  "x": 16,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/tea_house_tanuki_elder_grumpy.png": {
+  "x": 32,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/tea_house_tanuki_grown_grumpy.png": {
+  "x": 48,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/tide_crab.png": {
+  "x": 64,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/tide_crab_baby_bright.png": {
+  "x": 80,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/tide_crab_egg.png": {
+  "x": 96,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/tide_crab_elder_bright.png": {
+  "x": 112,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/tide_crab_elder_grumpy.png": {
+  "x": 128,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/tide_crab_grown_grumpy.png": {
+  "x": 144,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/treasure_chest_pup.png": {
+  "x": 160,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/treasure_chest_pup_baby_bright.png": {
+  "x": 176,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/treasure_chest_pup_egg.png": {
+  "x": 192,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/treasure_chest_pup_elder_bright.png": {
+  "x": 208,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/treasure_chest_pup_elder_grumpy.png": {
+  "x": 224,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/treasure_chest_pup_grown_grumpy.png": {
+  "x": 240,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/twiglet_deer.png": {
+  "x": 256,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/twiglet_deer_baby_bright.png": {
+  "x": 272,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/twiglet_deer_egg.png": {
+  "x": 288,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/twiglet_deer_elder_bright.png": {
+  "x": 304,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/twiglet_deer_elder_grumpy.png": {
+  "x": 320,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/twiglet_deer_grown_grumpy.png": {
+  "x": 336,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/vine_serpent.png": {
+  "x": 352,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/vine_serpent_baby_bright.png": {
+  "x": 368,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/vine_serpent_egg.png": {
+  "x": 384,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/vine_serpent_elder_bright.png": {
+  "x": 400,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/vine_serpent_elder_grumpy.png": {
+  "x": 416,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/vine_serpent_grown_grumpy.png": {
+  "x": 432,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/wave_dolphin_calf.png": {
+  "x": 448,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/wave_dolphin_calf_baby_bright.png": {
+  "x": 464,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/wave_dolphin_calf_egg.png": {
+  "x": 480,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/wave_dolphin_calf_elder_bright.png": {
+  "x": 496,
+  "y": 160,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/wave_dolphin_calf_elder_grumpy.png": {
+  "x": 0,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "creatures/wave_dolphin_calf_grown_grumpy.png": {
+  "x": 16,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/ancient_fruit_tart.png": {
+  "x": 32,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/apple_pie.png": {
+  "x": 48,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/baked_apples.png": {
+  "x": 64,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/bamboo_shoot_soup.png": {
+  "x": 80,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/banana_fritters.png": {
+  "x": 96,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/berry_cake.png": {
+  "x": 112,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/cactus_fruit_jelly.png": {
+  "x": 128,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/carrot_stew.png": {
+  "x": 144,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/city_seed_cake.png": {
+  "x": 160,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/coral_berry_salad.png": {
+  "x": 176,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/crystal_mushroom_feast.png": {
+  "x": 192,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/dawn_dew_sorbet.png": {
+  "x": 208,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/deep_sea_glow_soup.png": {
+  "x": 224,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/gold_berry_jam.png": {
+  "x": 240,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/golden_cake.png": {
+  "x": 256,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/grilled_fish.png": {
+  "x": 272,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/grilled_river_fish.png": {
+  "x": 288,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/guild_feast_platter.png": {
+  "x": 304,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/herb_dumplings.png": {
+  "x": 320,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/honey_tea.png": {
+  "x": 336,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/hot_cocoa.png": {
+  "x": 352,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/kelp_noodles.png": {
+  "x": 368,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/lotus_seed_pudding.png": {
+  "x": 384,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/melon_sorbet.png": {
+  "x": 400,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/mist_tea_jelly.png": {
+  "x": 416,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/moonpetal_tea_ceremony.png": {
+  "x": 432,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/mountain_herb_soup.png": {
+  "x": 448,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/mushroom_soup.png": {
+  "x": 464,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/nut_brittle.png": {
+  "x": 480,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/oasis_fish_stew.png": {
+  "x": 496,
+  "y": 176,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/orchid_nectar_cake.png": {
+  "x": 0,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/palace_lotus_cake.png": {
+  "x": 16,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/pearl_pudding.png": {
+  "x": 32,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/pine_nut_brittle.png": {
+  "x": 48,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/portal_jelly_feast.png": {
+  "x": 64,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/rice_dumplings.png": {
+  "x": 80,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/roasted_seeds.png": {
+  "x": 96,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/sailor_fish_pie.png": {
+  "x": 112,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/seaweed_crisps.png": {
+  "x": 128,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/seaweed_salad.png": {
+  "x": 144,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/silkberry_tart.png": {
+  "x": 160,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/smoked_fish.png": {
+  "x": 176,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/snowberry_cake.png": {
+  "x": 192,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/spiced_dates.png": {
+  "x": 208,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/spiced_mango.png": {
+  "x": 224,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/spiced_pumpkin.png": {
+  "x": 240,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/spiced_river_fish.png": {
+  "x": 256,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/starfruit_jam.png": {
+  "x": 272,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/stone_baked_bread.png": {
+  "x": 288,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/storm_fruit_pie.png": {
+  "x": 304,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "dishes/sunken_spice_stew.png": {
+  "x": 320,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "effects/anger_effect.png": {
+  "x": 336,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "effects/bell_stars_effect.png": {
+  "x": 352,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "effects/bond_hearts_effect.png": {
+  "x": 368,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "effects/broken_heart_effect.png": {
+  "x": 384,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "effects/bubble_effect.png": {
+  "x": 400,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "effects/chop_effect.png": {
+  "x": 416,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "effects/escape_puff_effect.png": {
+  "x": 432,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "effects/evolution_glow_effect.png": {
+  "x": 448,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "effects/exclamation_alert_effect.png": {
+  "x": 464,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "effects/fire_flame_effect.png": {
+  "x": 480,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "effects/firefly_orb_effect.png": {
+  "x": 496,
+  "y": 192,
+  "w": 16,
+  "h": 16
+ },
+ "effects/fish_bite_effect.png": {
+  "x": 0,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/footstep_effect.png": {
+  "x": 16,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/glow_orb_effect.png": {
+  "x": 32,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/heal_cross_effect.png": {
+  "x": 48,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/heart_effect.png": {
+  "x": 64,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/hunger_effect.png": {
+  "x": 80,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/leaf_fall_effect.png": {
+  "x": 96,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/level_up_star_effect.png": {
+  "x": 112,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/mine_sparks_effect.png": {
+  "x": 128,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/music_note_effect.png": {
+  "x": 144,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/petal_fall_effect.png": {
+  "x": 160,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/poison_bubble_effect.png": {
+  "x": 176,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/portal_swirl_effect.png": {
+  "x": 192,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/question_effect.png": {
+  "x": 208,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/rain_drop_effect.png": {
+  "x": 224,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/shadow_blob_effect.png": {
+  "x": 240,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/shooting_star_effect.png": {
+  "x": 256,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/skill_up_effect.png": {
+  "x": 272,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/sleep_z_effect.png": {
+  "x": 288,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/smoke_puff_effect.png": {
+  "x": 304,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/snowflake_effect.png": {
+  "x": 320,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/sparkle_effect.png": {
+  "x": 336,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/splash_effect.png": {
+  "x": 352,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/steam_effect.png": {
+  "x": 368,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/sweat_effect.png": {
+  "x": 384,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "effects/water_drop_effect.png": {
+  "x": 400,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "emotes/angry_emote.png": {
+  "x": 416,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "emotes/chat_bubble_dots_ellipsis.png": {
+  "x": 432,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "emotes/chat_bubble_empty.png": {
+  "x": 448,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "emotes/chat_bubble_exclamation.png": {
+  "x": 464,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "emotes/chat_bubble_heart.png": {
+  "x": 480,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "emotes/chat_bubble_music.png": {
+  "x": 496,
+  "y": 208,
+  "w": 16,
+  "h": 16
+ },
+ "emotes/chat_bubble_question.png": {
+  "x": 0,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "emotes/cry_emote.png": {
+  "x": 16,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "emotes/happy_emote.png": {
+  "x": 32,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "emotes/laugh_emote.png": {
+  "x": 48,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "emotes/love_emote.png": {
+  "x": 64,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "emotes/sad_emote.png": {
+  "x": 80,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "emotes/sleepy_emote.png": {
+  "x": 96,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "emotes/surprised_emote.png": {
+  "x": 112,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "emotes/thumbs_up_emote.png": {
+  "x": 128,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "emotes/wave_emote.png": {
+  "x": 144,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/backpack.png": {
+  "x": 160,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/bath.png": {
+  "x": 176,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/beehive.png": {
+  "x": 192,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/bookshelf.png": {
+  "x": 208,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/bucket_stand.png": {
+  "x": 224,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/carry_bucket.png": {
+  "x": 240,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/chest.png": {
+  "x": 256,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/compost_heap.png": {
+  "x": 272,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/creature_bed.png": {
+  "x": 288,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/creature_shelter.png": {
+  "x": 304,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/door.png": {
+  "x": 320,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/dye_vat.png": {
+  "x": 336,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/fence_and_gate_set.png": {
+  "x": 352,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/floor_batch_brick.png": {
+  "x": 368,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/floor_batch_regional.png": {
+  "x": 384,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/floor_batch_stone.png": {
+  "x": 400,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/floor_batch_wood.png": {
+  "x": 416,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/forge.png": {
+  "x": 432,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/fridge.png": {
+  "x": 448,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/garden_bed.png": {
+  "x": 464,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/garden_lamp.png": {
+  "x": 480,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/greenhouse.png": {
+  "x": 496,
+  "y": 224,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/home.png": {
+  "x": 0,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/home_water_store.png": {
+  "x": 16,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/kiln.png": {
+  "x": 32,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/kitchen_room.png": {
+  "x": 48,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/lamp.png": {
+  "x": 64,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/loom.png": {
+  "x": 80,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/market_stall.png": {
+  "x": 96,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/path_tiles.png": {
+  "x": 112,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/patterned_rug.png": {
+  "x": 128,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/picture_wall_hanging.png": {
+  "x": 144,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/plain_rug.png": {
+  "x": 160,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/player_bed.png": {
+  "x": 176,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/pond.png": {
+  "x": 192,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/rain_barrel.png": {
+  "x": 208,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/roof_batch_brick.png": {
+  "x": 224,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/roof_batch_regional.png": {
+  "x": 240,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/roof_batch_stone.png": {
+  "x": 256,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/roof_batch_wood.png": {
+  "x": 272,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/scarecrow.png": {
+  "x": 288,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/shower.png": {
+  "x": 304,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/small_wooden_table.png": {
+  "x": 320,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/stairs.png": {
+  "x": 336,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/storage_shed.png": {
+  "x": 352,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/stove.png": {
+  "x": 368,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/tea_set.png": {
+  "x": 384,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/wall_batch_brick.png": {
+  "x": 400,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/wall_batch_regional.png": {
+  "x": 416,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/wall_batch_stone.png": {
+  "x": 432,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/wall_batch_wood.png": {
+  "x": 448,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/well.png": {
+  "x": 464,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/window.png": {
+  "x": 480,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/wooden_chair.png": {
+  "x": 496,
+  "y": 240,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/workbench.png": {
+  "x": 0,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "furniture/workshop_room.png": {
+  "x": 16,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/amber_resin_drop.png": {
+  "x": 32,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/ancient_seed_pod.png": {
+  "x": 48,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/angler_light_orb.png": {
+  "x": 64,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/bamboo_joint_cup.png": {
+  "x": 80,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/bright_feather.png": {
+  "x": 96,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/coral_branch_piece.png": {
+  "x": 112,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/curled_horn_shaving.png": {
+  "x": 128,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/desert_glass_bead.png": {
+  "x": 144,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/dragon_scale.png": {
+  "x": 160,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/electric_scale_flake.png": {
+  "x": 176,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/ember_glass_bead.png": {
+  "x": 192,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/feline_whisker.png": {
+  "x": 208,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/fragrant_tea_leaves.png": {
+  "x": 224,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/frog_song_reed.png": {
+  "x": 240,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/frost_crystal_chip.png": {
+  "x": 256,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/fungal_spore_print.png": {
+  "x": 272,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/glistening_silk_strand.png": {
+  "x": 288,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/glow_spore_pouch.png": {
+  "x": 304,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/honeycomb_wax_piece.png": {
+  "x": 320,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/ink_pearl.png": {
+  "x": 336,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/jeweled_collar_tag.png": {
+  "x": 352,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/kelp_ribbon.png": {
+  "x": 368,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/leaf_token.png": {
+  "x": 384,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/leafy_sprig_bundle.png": {
+  "x": 400,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/moonpetal_pressing.png": {
+  "x": 416,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/moth_dust_pouch.png": {
+  "x": 432,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/nutkin_cap.png": {
+  "x": 448,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/pearl_bead.png": {
+  "x": 464,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/polished_brass_bell.png": {
+  "x": 480,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/polished_pebble.png": {
+  "x": 496,
+  "y": 256,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/portal_glass_shard.png": {
+  "x": 0,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/seahorse_curl_charm.png": {
+  "x": 16,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/shiny_scale_flake.png": {
+  "x": 32,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/smooth_river_stone.png": {
+  "x": 48,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/smooth_shell_piece.png": {
+  "x": 64,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/snow_down_tuft.png": {
+  "x": 80,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/soft_wool_tuft.png": {
+  "x": 96,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/star_feather.png": {
+  "x": 112,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/storm_feather.png": {
+  "x": 128,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "gifts/vine_fibre_coil.png": {
+  "x": 144,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/ancient_fruit.png": {
+  "x": 160,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/apples.png": {
+  "x": 176,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/bamboo.png": {
+  "x": 192,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/bamboo_shoots.png": {
+  "x": 208,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/bananas.png": {
+  "x": 224,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/berries.png": {
+  "x": 240,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/cactus_fruit.png": {
+  "x": 256,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/carrots.png": {
+  "x": 272,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/clay.png": {
+  "x": 288,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/cocoa_beans.png": {
+  "x": 304,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/common_fish.png": {
+  "x": 320,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/common_herbs.png": {
+  "x": 336,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/common_medicine.png": {
+  "x": 352,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/common_mushrooms.png": {
+  "x": 368,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/compost.png": {
+  "x": 384,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/copper_ore.png": {
+  "x": 400,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/coral_berries.png": {
+  "x": 416,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/cotton.png": {
+  "x": 432,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/creature_egg.png": {
+  "x": 448,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/creature_treats.png": {
+  "x": 464,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/crystal_mushrooms.png": {
+  "x": 480,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/crystal_orbs.png": {
+  "x": 496,
+  "y": 272,
+  "w": 16,
+  "h": 16
+ },
+ "items/crystal_shards.png": {
+  "x": 0,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/dates.png": {
+  "x": 16,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/desert_spices.png": {
+  "x": 32,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/eggs.png": {
+  "x": 48,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/ember_stone.png": {
+  "x": 64,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/flowers.png": {
+  "x": 80,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/glow_berries.png": {
+  "x": 96,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/glow_mushrooms.png": {
+  "x": 112,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/glow_plankton.png": {
+  "x": 128,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/gold_berries.png": {
+  "x": 144,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/gold_ore.png": {
+  "x": 160,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/golden_honey.png": {
+  "x": 176,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/gravel.png": {
+  "x": 192,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/hardwood_logs.png": {
+  "x": 208,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/honey.png": {
+  "x": 224,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/iron_ore.png": {
+  "x": 240,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/kelp.png": {
+  "x": 256,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/leaves.png": {
+  "x": 272,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/lotus_seeds.png": {
+  "x": 288,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/mangoes.png": {
+  "x": 304,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/marble.png": {
+  "x": 320,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/melons.png": {
+  "x": 336,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/memorial_stone.png": {
+  "x": 352,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/milk.png": {
+  "x": 368,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/mist_herbs.png": {
+  "x": 384,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/moon_well_water.png": {
+  "x": 400,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/moonpetals.png": {
+  "x": 416,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/moonstone.png": {
+  "x": 432,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/mountain_herbs.png": {
+  "x": 448,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/nuts.png": {
+  "x": 464,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/oasis_fish.png": {
+  "x": 480,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/oasis_melons.png": {
+  "x": 496,
+  "y": 288,
+  "w": 16,
+  "h": 16
+ },
+ "items/obsidian.png": {
+  "x": 0,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/orchid_nectar.png": {
+  "x": 16,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/pine_nuts.png": {
+  "x": 32,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/plant_fibre.png": {
+  "x": 48,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/portal_jelly.png": {
+  "x": 64,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/potatoes.png": {
+  "x": 80,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/pumpkins.png": {
+  "x": 96,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/rare_fish.png": {
+  "x": 112,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/rare_flowers.png": {
+  "x": 128,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/resin.png": {
+  "x": 144,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/rice.png": {
+  "x": 160,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/rich_compost.png": {
+  "x": 176,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/river_fish.png": {
+  "x": 192,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/sand.png": {
+  "x": 208,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/scrap_material.png": {
+  "x": 224,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/seaweed.png": {
+  "x": 240,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/shells.png": {
+  "x": 256,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/silk.png": {
+  "x": 272,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/silkberries.png": {
+  "x": 288,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/silver_ore.png": {
+  "x": 304,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/sky_feathers.png": {
+  "x": 320,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/sky_fruit.png": {
+  "x": 336,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/snow_herbs.png": {
+  "x": 352,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/snowberries.png": {
+  "x": 368,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/softwood_logs.png": {
+  "x": 384,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/star_metal_ore.png": {
+  "x": 400,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/starfruit.png": {
+  "x": 416,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/stone.png": {
+  "x": 432,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/storm_fruit.png": {
+  "x": 448,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/tide_pearls.png": {
+  "x": 464,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/twigs.png": {
+  "x": 480,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/water.png": {
+  "x": 496,
+  "y": 304,
+  "w": 16,
+  "h": 16
+ },
+ "items/wheat.png": {
+  "x": 0,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "items/wool.png": {
+  "x": 16,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/arena_marker.png": {
+  "x": 32,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/bathhouse_marker.png": {
+  "x": 48,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/beach_marker.png": {
+  "x": 64,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/bridge_marker.png": {
+  "x": 80,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/cave_marker.png": {
+  "x": 96,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/city_marker.png": {
+  "x": 112,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/danger_marker.png": {
+  "x": 128,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/desert_marker.png": {
+  "x": 144,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/dungeon_marker.png": {
+  "x": 160,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/farm_marker.png": {
+  "x": 176,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/fishing_spot_marker.png": {
+  "x": 192,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/forest_marker.png": {
+  "x": 208,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/guild_hall_marker.png": {
+  "x": 224,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/help_marker.png": {
+  "x": 240,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/home_marker.png": {
+  "x": 256,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/jungle_marker.png": {
+  "x": 272,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/market_marker.png": {
+  "x": 288,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/mine_marker.png": {
+  "x": 304,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/mountain_marker.png": {
+  "x": 320,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/ninja_village_marker.png": {
+  "x": 336,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/palace_marker.png": {
+  "x": 352,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/player_marker.png": {
+  "x": 368,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/portal_marker.png": {
+  "x": 384,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/quest_marker.png": {
+  "x": 400,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/river_marker.png": {
+  "x": 416,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/secret_marker.png": {
+  "x": 432,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/shop_marker.png": {
+  "x": 448,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/shrine_marker.png": {
+  "x": 464,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/snow_marker.png": {
+  "x": 480,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/temple_marker.png": {
+  "x": 496,
+  "y": 320,
+  "w": 16,
+  "h": 16
+ },
+ "map/training_school_marker.png": {
+  "x": 0,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "map/treasure_marker.png": {
+  "x": 16,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "map/village_marker.png": {
+  "x": 32,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "map/waterfall_marker.png": {
+  "x": 48,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/creature_nearby_marker.png": {
+  "x": 64,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/crop_ready_marker.png": {
+  "x": 80,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/daily_quest_marker.png": {
+  "x": 96,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/danger_marker_pin.png": {
+  "x": 112,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/event_marker.png": {
+  "x": 128,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/fishing_spot_ready_marker.png": {
+  "x": 144,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/guild_quest_marker.png": {
+  "x": 160,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/help_needed_marker.png": {
+  "x": 176,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/home_claimable_marker.png": {
+  "x": 192,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/home_claimed_marker.png": {
+  "x": 208,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/locked_marker.png": {
+  "x": 224,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/new_marker.png": {
+  "x": 240,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/node_ready_marker.png": {
+  "x": 256,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/portal_open_marker.png": {
+  "x": 272,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/quest_available_marker.png": {
+  "x": 288,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/quest_complete_marker.png": {
+  "x": 304,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/rare_spawn_marker.png": {
+  "x": 320,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/safe_marker_pin.png": {
+  "x": 336,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/shop_closed_marker.png": {
+  "x": 352,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/shop_open_marker.png": {
+  "x": 368,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/star_marker_pin.png": {
+  "x": 384,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/temple_blessing_ready_marker.png": {
+  "x": 400,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "markers/training_available_marker.png": {
+  "x": 416,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "npc/arena_host_down.png": {
+  "x": 432,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "npc/arena_host_left.png": {
+  "x": 448,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "npc/arena_host_right.png": {
+  "x": 464,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "npc/arena_host_up.png": {
+  "x": 480,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "npc/bakery_keeper_down.png": {
+  "x": 496,
+  "y": 336,
+  "w": 16,
+  "h": 16
+ },
+ "npc/bakery_keeper_left.png": {
+  "x": 0,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/bakery_keeper_right.png": {
+  "x": 16,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/bakery_keeper_up.png": {
+  "x": 32,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/blacksmith_villager_down.png": {
+  "x": 48,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/blacksmith_villager_left.png": {
+  "x": 64,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/blacksmith_villager_right.png": {
+  "x": 80,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/blacksmith_villager_up.png": {
+  "x": 96,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/building_teacher_down.png": {
+  "x": 112,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/building_teacher_left.png": {
+  "x": 128,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/building_teacher_right.png": {
+  "x": 144,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/building_teacher_up.png": {
+  "x": 160,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/child_villager_down.png": {
+  "x": 176,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/child_villager_left.png": {
+  "x": 192,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/child_villager_right.png": {
+  "x": 208,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/child_villager_up.png": {
+  "x": 224,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/cook_villager_down.png": {
+  "x": 240,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/cook_villager_left.png": {
+  "x": 256,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/cook_villager_right.png": {
+  "x": 272,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/cook_villager_up.png": {
+  "x": 288,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/cooking_teacher_down.png": {
+  "x": 304,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/cooking_teacher_left.png": {
+  "x": 320,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/cooking_teacher_right.png": {
+  "x": 336,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/cooking_teacher_up.png": {
+  "x": 352,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/crafting_teacher_down.png": {
+  "x": 368,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/crafting_teacher_left.png": {
+  "x": 384,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/crafting_teacher_right.png": {
+  "x": 400,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/crafting_teacher_up.png": {
+  "x": 416,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/desert_trader_down.png": {
+  "x": 432,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/desert_trader_left.png": {
+  "x": 448,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/desert_trader_right.png": {
+  "x": 464,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/desert_trader_up.png": {
+  "x": 480,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/farmer_villager_down.png": {
+  "x": 496,
+  "y": 352,
+  "w": 16,
+  "h": 16
+ },
+ "npc/farmer_villager_left.png": {
+  "x": 0,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/farmer_villager_right.png": {
+  "x": 16,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/farmer_villager_up.png": {
+  "x": 32,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/festival_host_down.png": {
+  "x": 48,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/festival_host_left.png": {
+  "x": 64,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/festival_host_right.png": {
+  "x": 80,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/festival_host_up.png": {
+  "x": 96,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/fisher_villager_down.png": {
+  "x": 112,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/fisher_villager_left.png": {
+  "x": 128,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/fisher_villager_right.png": {
+  "x": 144,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/fisher_villager_up.png": {
+  "x": 160,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/fishing_teacher_down.png": {
+  "x": 176,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/fishing_teacher_left.png": {
+  "x": 192,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/fishing_teacher_right.png": {
+  "x": 208,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/fishing_teacher_up.png": {
+  "x": 224,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/fjord_fisher_down.png": {
+  "x": 240,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/fjord_fisher_left.png": {
+  "x": 256,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/fjord_fisher_right.png": {
+  "x": 272,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/fjord_fisher_up.png": {
+  "x": 288,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/foraging_teacher_down.png": {
+  "x": 304,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/foraging_teacher_left.png": {
+  "x": 320,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/foraging_teacher_right.png": {
+  "x": 336,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/foraging_teacher_up.png": {
+  "x": 352,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/gardening_teacher_down.png": {
+  "x": 368,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/gardening_teacher_left.png": {
+  "x": 384,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/gardening_teacher_right.png": {
+  "x": 400,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/gardening_teacher_up.png": {
+  "x": 416,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/guild_clerk_down.png": {
+  "x": 432,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/guild_clerk_left.png": {
+  "x": 448,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/guild_clerk_right.png": {
+  "x": 464,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/guild_clerk_up.png": {
+  "x": 480,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/guild_master_down.png": {
+  "x": 496,
+  "y": 368,
+  "w": 16,
+  "h": 16
+ },
+ "npc/guild_master_left.png": {
+  "x": 0,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/guild_master_right.png": {
+  "x": 16,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/guild_master_up.png": {
+  "x": 32,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/head_teacher_down.png": {
+  "x": 48,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/head_teacher_left.png": {
+  "x": 64,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/head_teacher_right.png": {
+  "x": 80,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/head_teacher_up.png": {
+  "x": 96,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/herbalist_villager_down.png": {
+  "x": 112,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/herbalist_villager_left.png": {
+  "x": 128,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/herbalist_villager_right.png": {
+  "x": 144,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/herbalist_villager_up.png": {
+  "x": 160,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/innkeeper_villager_down.png": {
+  "x": 176,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/innkeeper_villager_left.png": {
+  "x": 192,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/innkeeper_villager_right.png": {
+  "x": 208,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/innkeeper_villager_up.png": {
+  "x": 224,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/jungle_guide_down.png": {
+  "x": 240,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/jungle_guide_left.png": {
+  "x": 256,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/jungle_guide_right.png": {
+  "x": 272,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/jungle_guide_up.png": {
+  "x": 288,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/miner_villager_down.png": {
+  "x": 304,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/miner_villager_left.png": {
+  "x": 320,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/miner_villager_right.png": {
+  "x": 336,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/miner_villager_up.png": {
+  "x": 352,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/mining_teacher_down.png": {
+  "x": 368,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/mining_teacher_left.png": {
+  "x": 384,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/mining_teacher_right.png": {
+  "x": 400,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/mining_teacher_up.png": {
+  "x": 416,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/ninja_elder_down.png": {
+  "x": 432,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/ninja_elder_left.png": {
+  "x": 448,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/ninja_elder_right.png": {
+  "x": 464,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/ninja_elder_up.png": {
+  "x": 480,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/palace_attendant_down.png": {
+  "x": 496,
+  "y": 384,
+  "w": 16,
+  "h": 16
+ },
+ "npc/palace_attendant_left.png": {
+  "x": 0,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/palace_attendant_right.png": {
+  "x": 16,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/palace_attendant_up.png": {
+  "x": 32,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/refining_teacher_down.png": {
+  "x": 48,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/refining_teacher_left.png": {
+  "x": 64,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/refining_teacher_right.png": {
+  "x": 80,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/refining_teacher_up.png": {
+  "x": 96,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/shopkeeper_down.png": {
+  "x": 112,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/shopkeeper_left.png": {
+  "x": 128,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/shopkeeper_right.png": {
+  "x": 144,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/shopkeeper_up.png": {
+  "x": 160,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/tailor_villager_down.png": {
+  "x": 176,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/tailor_villager_left.png": {
+  "x": 192,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/tailor_villager_right.png": {
+  "x": 208,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/tailor_villager_up.png": {
+  "x": 224,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/temple_keeper_down.png": {
+  "x": 240,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/temple_keeper_left.png": {
+  "x": 256,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/temple_keeper_right.png": {
+  "x": 272,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/temple_keeper_up.png": {
+  "x": 288,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/town_guard_down.png": {
+  "x": 304,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/town_guard_left.png": {
+  "x": 320,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/town_guard_right.png": {
+  "x": 336,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/town_guard_up.png": {
+  "x": 352,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/village_elder_down.png": {
+  "x": 368,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/village_elder_left.png": {
+  "x": 384,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/village_elder_right.png": {
+  "x": 400,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/village_elder_up.png": {
+  "x": 416,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/woodcutter_villager_down.png": {
+  "x": 432,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/woodcutter_villager_left.png": {
+  "x": 448,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/woodcutter_villager_right.png": {
+  "x": 464,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/woodcutter_villager_up.png": {
+  "x": 480,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/woodcutting_teacher_down.png": {
+  "x": 496,
+  "y": 400,
+  "w": 16,
+  "h": 16
+ },
+ "npc/woodcutting_teacher_left.png": {
+  "x": 0,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "npc/woodcutting_teacher_right.png": {
+  "x": 16,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "npc/woodcutting_teacher_up.png": {
+  "x": 32,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v1_down.png": {
+  "x": 48,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v1_left.png": {
+  "x": 64,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v1_portrait.png": {
+  "x": 80,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v1_right.png": {
+  "x": 96,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v1_up.png": {
+  "x": 112,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v2_down.png": {
+  "x": 128,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v2_left.png": {
+  "x": 144,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v2_portrait.png": {
+  "x": 160,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v2_right.png": {
+  "x": 176,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v2_up.png": {
+  "x": 192,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v3_down.png": {
+  "x": 208,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v3_left.png": {
+  "x": 224,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v3_portrait.png": {
+  "x": 240,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v3_right.png": {
+  "x": 256,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v3_up.png": {
+  "x": 272,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v4_down.png": {
+  "x": 288,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v4_left.png": {
+  "x": 304,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v4_portrait.png": {
+  "x": 320,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v4_right.png": {
+  "x": 336,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v4_up.png": {
+  "x": 352,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v5_down.png": {
+  "x": 368,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v5_left.png": {
+  "x": 384,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v5_portrait.png": {
+  "x": 400,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v5_right.png": {
+  "x": 416,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v5_up.png": {
+  "x": 432,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v6_down.png": {
+  "x": 448,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v6_left.png": {
+  "x": 464,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v6_portrait.png": {
+  "x": 480,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v6_right.png": {
+  "x": 496,
+  "y": 416,
+  "w": 16,
+  "h": 16
+ },
+ "player/player_v6_up.png": {
+  "x": 0,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/barrels.png": {
+  "x": 16,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/bricks.png": {
+  "x": 32,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/ceramic.png": {
+  "x": 48,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/ceramic_tiles.png": {
+  "x": 64,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/cloth.png": {
+  "x": 80,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/cocoa_powder.png": {
+  "x": 96,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/concrete_block.png": {
+  "x": 112,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/copper_bar.png": {
+  "x": 128,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/glass.png": {
+  "x": 144,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/glass_pane.png": {
+  "x": 160,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/gold_bar.png": {
+  "x": 176,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/hardwood_planks.png": {
+  "x": 192,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/hinges.png": {
+  "x": 208,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/iron_bar.png": {
+  "x": 224,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/nails.png": {
+  "x": 240,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/planks.png": {
+  "x": 256,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/porcelain.png": {
+  "x": 272,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/roof_tiles.png": {
+  "x": 288,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/rope.png": {
+  "x": 304,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/silk_cloth.png": {
+  "x": 320,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/silver_bar.png": {
+  "x": 336,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/star_metal_bar.png": {
+  "x": 352,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/thatch_bundle.png": {
+  "x": 368,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/window_glass.png": {
+  "x": 384,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "refined/woven_leaf.png": {
+  "x": 400,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/ancient_fruit_seeds.png": {
+  "x": 416,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/apple_sapling.png": {
+  "x": 432,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/bamboo_shoots_planting.png": {
+  "x": 448,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/banana_seeds.png": {
+  "x": 464,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/cactus_seeds.png": {
+  "x": 480,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/carrot_seeds.png": {
+  "x": 496,
+  "y": 432,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/common_mushroom_spores.png": {
+  "x": 0,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/coral_berry_seeds.png": {
+  "x": 16,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/cotton_seeds.png": {
+  "x": 32,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/crystal_mushroom_spores.png": {
+  "x": 48,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/date_seeds.png": {
+  "x": 64,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/flower_seeds.png": {
+  "x": 80,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/glow_berry_seeds.png": {
+  "x": 96,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/glow_mushroom_spores.png": {
+  "x": 112,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/gold_berry_seeds.png": {
+  "x": 128,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/herb_seeds.png": {
+  "x": 144,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/lotus_seeds_packet.png": {
+  "x": 160,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/mango_seeds.png": {
+  "x": 176,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/melon_seeds.png": {
+  "x": 192,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/moonpetal_seeds.png": {
+  "x": 208,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/nut_sapling.png": {
+  "x": 224,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/potato_seeds.png": {
+  "x": 240,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/pumpkin_seeds.png": {
+  "x": 256,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/rare_flower_seeds.png": {
+  "x": 272,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/rice_seeds.png": {
+  "x": 288,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/silkberry_seeds.png": {
+  "x": 304,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/sky_fruit_seeds.png": {
+  "x": 320,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/snowberry_seeds.png": {
+  "x": 336,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/starfruit_seeds.png": {
+  "x": 352,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/storm_fruit_seeds.png": {
+  "x": 368,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/tree_sapling.png": {
+  "x": 384,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "seeds/wheat_seeds.png": {
+  "x": 400,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/arena_sand_tile.png": {
+  "x": 416,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/ash_tile.png": {
+  "x": 432,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/autumn_leaves_tile.png": {
+  "x": 448,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/bamboo_grove_floor_tile.png": {
+  "x": 464,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/bathhouse_tile_floor.png": {
+  "x": 480,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/beach_edge_tile.png": {
+  "x": 496,
+  "y": 448,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/beach_sand_tile.png": {
+  "x": 0,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/canal_water_tile.png": {
+  "x": 16,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/cave_floor_tile.png": {
+  "x": 32,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/cherry_petals_tile.png": {
+  "x": 48,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/city_cobble_tile.png": {
+  "x": 64,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/city_paving_tile.png": {
+  "x": 80,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/city_road_horizontal.png": {
+  "x": 96,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/city_road_vertical.png": {
+  "x": 112,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/clay_ground_tile.png": {
+  "x": 128,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/coral_sand_tile.png": {
+  "x": 144,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/crystal_floor_tile.png": {
+  "x": 160,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/dark_cave_floor_tile.png": {
+  "x": 176,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/dark_grass_tile.png": {
+  "x": 192,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/deep_sea_water_tile.png": {
+  "x": 208,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/desert_adobe_floor_tile.png": {
+  "x": 224,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/desert_sand_tile.png": {
+  "x": 240,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/desert_trail_path.png": {
+  "x": 256,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/dirt_path_corner.png": {
+  "x": 272,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/dirt_path_cross_junction.png": {
+  "x": 288,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/dirt_path_end.png": {
+  "x": 304,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/dirt_path_horizontal.png": {
+  "x": 320,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/dirt_path_t_junction.png": {
+  "x": 336,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/dirt_path_vertical.png": {
+  "x": 352,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/dirt_tile.png": {
+  "x": 368,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/dry_grass_tile.png": {
+  "x": 384,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/farm_soil_tile.png": {
+  "x": 400,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/fjord_plank_tile.png": {
+  "x": 416,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/fjord_water_tile.png": {
+  "x": 432,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/ford_stones_tile.png": {
+  "x": 448,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/forest_floor_tile.png": {
+  "x": 464,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/frosty_dirt_tile.png": {
+  "x": 480,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/garden_bed_soil_tile.png": {
+  "x": 496,
+  "y": 464,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/grass_tile.png": {
+  "x": 0,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/gravel_tile.png": {
+  "x": 16,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/graveyard_grass_tile.png": {
+  "x": 32,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/guild_hall_floor_tile.png": {
+  "x": 48,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/highland_grass_tile.png": {
+  "x": 64,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/hot_spring_tile.png": {
+  "x": 80,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/ice_hole_tile.png": {
+  "x": 96,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/ice_tile.png": {
+  "x": 112,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/jungle_floor_tile.png": {
+  "x": 128,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/jungle_plank_tile.png": {
+  "x": 144,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/jungle_trail_path.png": {
+  "x": 160,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/koi_pond_tile.png": {
+  "x": 176,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/lake_water_tile.png": {
+  "x": 192,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/lava_rock_tile.png": {
+  "x": 208,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/lily_pond_tile.png": {
+  "x": 224,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/log_bridge.png": {
+  "x": 240,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/market_ground_tile.png": {
+  "x": 256,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/meadow_grass_tile.png": {
+  "x": 272,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/mirror_lake_tile.png": {
+  "x": 288,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/mossy_stone_tile.png": {
+  "x": 304,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/mountain_rock_tile.png": {
+  "x": 320,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/mountain_trail_path.png": {
+  "x": 336,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/mud_tile.png": {
+  "x": 352,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/ninja_bamboo_floor_tile.png": {
+  "x": 368,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/ninja_tatami_tile.png": {
+  "x": 384,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/oasis_grass_tile.png": {
+  "x": 400,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/oasis_pool_tile.png": {
+  "x": 416,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/palace_marble_tile.png": {
+  "x": 432,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/palace_steps.png": {
+  "x": 448,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/palace_tile_floor.png": {
+  "x": 464,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/pebble_beach_tile.png": {
+  "x": 480,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/pond_water_tile.png": {
+  "x": 496,
+  "y": 480,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/portal_stone_tile.png": {
+  "x": 0,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/red_sand_tile.png": {
+  "x": 16,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/river_water_tile.png": {
+  "x": 32,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/rope_bridge.png": {
+  "x": 48,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/ruin_stone_tile.png": {
+  "x": 64,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/sand_path_horizontal.png": {
+  "x": 80,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/sand_tile.png": {
+  "x": 96,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/sea_water_tile.png": {
+  "x": 112,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/shore_edge_tile.png": {
+  "x": 128,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/shrine_gravel_tile.png": {
+  "x": 144,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/snow_lodge_floor_tile.png": {
+  "x": 160,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/snow_path_horizontal.png": {
+  "x": 176,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/snow_tile.png": {
+  "x": 192,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/snowy_grass_tile.png": {
+  "x": 208,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/steppe_tile.png": {
+  "x": 224,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/stone_bridge.png": {
+  "x": 240,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/stone_path_corner.png": {
+  "x": 256,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/stone_path_horizontal.png": {
+  "x": 272,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/stone_path_vertical.png": {
+  "x": 288,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/stone_steps.png": {
+  "x": 304,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/stream_water_tile.png": {
+  "x": 320,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/swamp_tile.png": {
+  "x": 336,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/swamp_water_tile.png": {
+  "x": 352,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/temple_stone_tile.png": {
+  "x": 368,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/tilled_soil_tile.png": {
+  "x": 384,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/tundra_tile.png": {
+  "x": 400,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/village_plank_floor_tile.png": {
+  "x": 416,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/waterfall_base_tile.png": {
+  "x": 432,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/waterfall_tile.png": {
+  "x": 448,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/wet_soil_tile.png": {
+  "x": 464,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/wooden_bridge.png": {
+  "x": 480,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/wooden_dock.png": {
+  "x": 496,
+  "y": 496,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/wooden_stairs_outdoor.png": {
+  "x": 0,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "tiles/woodland_path_floor_tile.png": {
+  "x": 16,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "tools/axe.png": {
+  "x": 32,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "tools/fishing_rod.png": {
+  "x": 48,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "tools/hammer.png": {
+  "x": 64,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "tools/net.png": {
+  "x": 80,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "tools/pickaxe.png": {
+  "x": 96,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "tools/shovel.png": {
+  "x": 112,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "tools/sickle.png": {
+  "x": 128,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "tools/watering_can.png": {
+  "x": 144,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/album.png": {
+  "x": 160,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/backpack_bag.png": {
+  "x": 176,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/block.png": {
+  "x": 192,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/bond.png": {
+  "x": 208,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/building_lesson.png": {
+  "x": 224,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/chat.png": {
+  "x": 240,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/chat_dm.png": {
+  "x": 256,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/chat_guild.png": {
+  "x": 272,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/chat_nearby.png": {
+  "x": 288,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/chest_storage.png": {
+  "x": 304,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/coins.png": {
+  "x": 320,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/cooking_lesson.png": {
+  "x": 336,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/crafting_lesson.png": {
+  "x": 352,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/creature_skill_charm.png": {
+  "x": 368,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/creature_skill_cook.png": {
+  "x": 384,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/creature_skill_craft.png": {
+  "x": 400,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/creature_skill_explore.png": {
+  "x": 416,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/creature_skill_fish.png": {
+  "x": 432,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/creature_skill_garden.png": {
+  "x": 448,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/creature_skill_mine.png": {
+  "x": 464,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/creature_skill_swim.png": {
+  "x": 480,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/deed_points.png": {
+  "x": 496,
+  "y": 512,
+  "w": 16,
+  "h": 16
+ },
+ "ui/egg.png": {
+  "x": 0,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/escape.png": {
+  "x": 16,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/evolution.png": {
+  "x": 32,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/feed.png": {
+  "x": 48,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/fishing_lesson.png": {
+  "x": 64,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/flavour_bitter.png": {
+  "x": 80,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/flavour_earthy.png": {
+  "x": 96,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/flavour_salty.png": {
+  "x": 112,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/flavour_sour.png": {
+  "x": 128,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/flavour_spicy.png": {
+  "x": 144,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/flavour_sweet.png": {
+  "x": 160,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/foraging_lesson.png": {
+  "x": 176,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/fridge_food_timer.png": {
+  "x": 192,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/gardening_lesson.png": {
+  "x": 208,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/gather.png": {
+  "x": 224,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/guild.png": {
+  "x": 240,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/happiness.png": {
+  "x": 256,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/heart_action.png": {
+  "x": 272,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/home.png": {
+  "x": 288,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/hunger.png": {
+  "x": 304,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/inspect_tool_durability.png": {
+  "x": 320,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/kindness.png": {
+  "x": 336,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/lesson_book.png": {
+  "x": 352,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/level_xp.png": {
+  "x": 368,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/map.png": {
+  "x": 384,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/memorial.png": {
+  "x": 400,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/menu.png": {
+  "x": 416,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/mining_lesson.png": {
+  "x": 432,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/moderation.png": {
+  "x": 448,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/mute.png": {
+  "x": 464,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/no_cancel.png": {
+  "x": 480,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/quest_help.png": {
+  "x": 496,
+  "y": 528,
+  "w": 16,
+  "h": 16
+ },
+ "ui/rarity_common.png": {
+  "x": 0,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/rarity_epic.png": {
+  "x": 16,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/rarity_legendary.png": {
+  "x": 32,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/rarity_rare.png": {
+  "x": 48,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/rarity_uncommon.png": {
+  "x": 64,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/refining_lesson.png": {
+  "x": 80,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/release_creature.png": {
+  "x": 96,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/report.png": {
+  "x": 112,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/save.png": {
+  "x": 128,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/settings.png": {
+  "x": 144,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/shop.png": {
+  "x": 160,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/skill_building.png": {
+  "x": 176,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/skill_cooking.png": {
+  "x": 192,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/skill_crafting.png": {
+  "x": 208,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/skill_fishing.png": {
+  "x": 224,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/skill_foraging.png": {
+  "x": 240,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/skill_gardening.png": {
+  "x": 256,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/skill_mining.png": {
+  "x": 272,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/skill_refining.png": {
+  "x": 288,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/skill_up.png": {
+  "x": 304,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/skill_woodcutting.png": {
+  "x": 320,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/sleep_energy.png": {
+  "x": 336,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/sync.png": {
+  "x": 352,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/teacher.png": {
+  "x": 368,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/temple_bell.png": {
+  "x": 384,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/training_fee.png": {
+  "x": 400,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/training_lesson.png": {
+  "x": 416,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/training_school.png": {
+  "x": 432,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/training_sessions_left.png": {
+  "x": 448,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/trait_charm.png": {
+  "x": 464,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/trait_cook.png": {
+  "x": 480,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/trait_craft.png": {
+  "x": 496,
+  "y": 544,
+  "w": 16,
+  "h": 16
+ },
+ "ui/trait_explore.png": {
+  "x": 0,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "ui/trait_fish.png": {
+  "x": 16,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "ui/trait_garden.png": {
+  "x": 32,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "ui/trait_mine.png": {
+  "x": 48,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "ui/trait_swim.png": {
+  "x": 64,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "ui/volume.png": {
+  "x": 80,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "ui/water_status.png": {
+  "x": 96,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "ui/woodcutting_lesson.png": {
+  "x": 112,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "ui/world_clock.png": {
+  "x": 128,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "ui/yes_confirm.png": {
+  "x": 144,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "weather/autumn_season_icon.png": {
+  "x": 160,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "weather/cloud_weather_icon.png": {
+  "x": 176,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "weather/dawn_icon.png": {
+  "x": 192,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "weather/day_icon.png": {
+  "x": 208,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "weather/dusk_icon.png": {
+  "x": 224,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "weather/fog_weather_icon.png": {
+  "x": 240,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "weather/moon_night_icon.png": {
+  "x": 256,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "weather/rain_weather_icon.png": {
+  "x": 272,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "weather/rainbow_weather_icon.png": {
+  "x": 288,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "weather/snow_weather_icon.png": {
+  "x": 304,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "weather/spring_season_icon.png": {
+  "x": 320,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "weather/storm_thunder_weather_icon.png": {
+  "x": 336,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "weather/summer_season_icon.png": {
+  "x": 352,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "weather/sun_weather_icon.png": {
+  "x": 368,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "weather/wind_weather_icon.png": {
+  "x": 384,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "weather/winter_season_icon.png": {
+  "x": 400,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "world/apple_tree.png": {
+  "x": 416,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "world/archway_tile.png": {
+  "x": 432,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "world/arena_building.png": {
+  "x": 448,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "world/autumn_amber_tree.png": {
+  "x": 464,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "world/bakery_shop_building.png": {
+  "x": 480,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "world/bamboo_clump.png": {
+  "x": 496,
+  "y": 560,
+  "w": 16,
+  "h": 16
+ },
+ "world/bamboo_fence_horizontal.png": {
+  "x": 0,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/bamboo_stalk_clump.png": {
+  "x": 16,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/barn_building.png": {
+  "x": 32,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/barrel_prop.png": {
+  "x": 48,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/bathhouse_building.png": {
+  "x": 64,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/bench_prop.png": {
+  "x": 80,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/berry_bush.png": {
+  "x": 96,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/berry_patch_bush.png": {
+  "x": 112,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/birdhouse_prop.png": {
+  "x": 128,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/blacksmith_building.png": {
+  "x": 144,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/boat_prop.png": {
+  "x": 160,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/bones_prop.png": {
+  "x": 176,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/boulder_rock.png": {
+  "x": 192,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/brazier_prop.png": {
+  "x": 208,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/brick_wall_tile.png": {
+  "x": 224,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/bridge_post_prop.png": {
+  "x": 240,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/cactus.png": {
+  "x": 256,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/campfire_prop.png": {
+  "x": 272,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/carrot_top_crop_ripe.png": {
+  "x": 288,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/cart_prop.png": {
+  "x": 304,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/cave_entrance.png": {
+  "x": 320,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/cave_wall_tile.png": {
+  "x": 336,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/cherry_blossom_tree.png": {
+  "x": 352,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/city_townhouse_building.png": {
+  "x": 368,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/city_training_school.png": {
+  "x": 384,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/claimable_plot_marker.png": {
+  "x": 400,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/claimed_home_plot_marker.png": {
+  "x": 416,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/cliff_tile.png": {
+  "x": 432,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/coal_node_rock.png": {
+  "x": 448,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/copper_ore_node_rock.png": {
+  "x": 464,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/coral_branch.png": {
+  "x": 480,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/cracked_wall_rock.png": {
+  "x": 496,
+  "y": 576,
+  "w": 16,
+  "h": 16
+ },
+ "world/crate_prop.png": {
+  "x": 0,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/crop_stage_1_seed.png": {
+  "x": 16,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/crop_stage_2_sprout.png": {
+  "x": 32,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/crop_stage_3_growing.png": {
+  "x": 48,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/crop_stage_4_ripe_ready.png": {
+  "x": 64,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/crystal_cluster.png": {
+  "x": 80,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/crystal_mushroom_patch.png": {
+  "x": 96,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/crystal_tree.png": {
+  "x": 112,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/dead_tree.png": {
+  "x": 128,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/desert_adobe_house.png": {
+  "x": 144,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/desert_adobe_wall_tile.png": {
+  "x": 160,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/desert_flower_bush.png": {
+  "x": 176,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/desert_market_stall.png": {
+  "x": 192,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/desert_training_school.png": {
+  "x": 208,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/dungeon_chest_closed.png": {
+  "x": 224,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/dungeon_chest_open.png": {
+  "x": 240,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/dungeon_entrance_door.png": {
+  "x": 256,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/dungeon_wall_tile.png": {
+  "x": 272,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/ember_crystal_cluster.png": {
+  "x": 288,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/ember_stone_node_rock.png": {
+  "x": 304,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/fern_bush.png": {
+  "x": 320,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/fir_tree.png": {
+  "x": 336,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/fireplace.png": {
+  "x": 352,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/fishing_hut_building.png": {
+  "x": 368,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/fjord_longhouse.png": {
+  "x": 384,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/fjord_training_longhouse.png": {
+  "x": 400,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/flower_bush.png": {
+  "x": 416,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/flower_planter_prop.png": {
+  "x": 432,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/flower_pot_planter.png": {
+  "x": 448,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/fountain_prop.png": {
+  "x": 464,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/gem_geode_rock.png": {
+  "x": 480,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/glow_mushroom_patch.png": {
+  "x": 496,
+  "y": 592,
+  "w": 16,
+  "h": 16
+ },
+ "world/gold_ore_node_rock.png": {
+  "x": 0,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/grass_tuft.png": {
+  "x": 16,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/gravel_pile_rock.png": {
+  "x": 32,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/greenhouse_building.png": {
+  "x": 48,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/guild_hall_building.png": {
+  "x": 64,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/hay_bale_prop.png": {
+  "x": 80,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/herb_bush.png": {
+  "x": 96,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/home_plot_marker.png": {
+  "x": 112,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/inn_building.png": {
+  "x": 128,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/interior_stairs_down.png": {
+  "x": 144,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/interior_stairs_up.png": {
+  "x": 160,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/iron_bars_tile.png": {
+  "x": 176,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/iron_ore_node_rock.png": {
+  "x": 192,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/jungle_flower_bush.png": {
+  "x": 208,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/jungle_hut_building.png": {
+  "x": 224,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/jungle_kapok_tree.png": {
+  "x": 240,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/jungle_training_school.png": {
+  "x": 256,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/jungle_wall_tile.png": {
+  "x": 272,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/kelp_clump.png": {
+  "x": 288,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/keyhole_dungeon_door.png": {
+  "x": 304,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/ladder_tile.png": {
+  "x": 320,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/lava_tile.png": {
+  "x": 336,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/lever_prop.png": {
+  "x": 352,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/lotus_flower.png": {
+  "x": 368,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/mailbox_prop.png": {
+  "x": 384,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/market_hall_building.png": {
+  "x": 400,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/market_stall.png": {
+  "x": 416,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/mine_entrance_house.png": {
+  "x": 432,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/moonpetal_flower_bush.png": {
+  "x": 448,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/moonstone_crystal_cluster.png": {
+  "x": 464,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/mossy_rock.png": {
+  "x": 480,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/mossy_vine_wall_tile.png": {
+  "x": 496,
+  "y": 608,
+  "w": 16,
+  "h": 16
+ },
+ "world/mountain_peak_tile.png": {
+  "x": 0,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/mushroom_patch.png": {
+  "x": 16,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/mushroom_tree.png": {
+  "x": 32,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/ninja_door_closed.png": {
+  "x": 48,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/ninja_house_building.png": {
+  "x": 64,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/ninja_training_dojo.png": {
+  "x": 80,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/ninja_wall_tile.png": {
+  "x": 96,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/notice_board_signpost.png": {
+  "x": 112,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/oak_tree.png": {
+  "x": 128,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/obsidian_rock.png": {
+  "x": 144,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/orange_fruit_tree.png": {
+  "x": 160,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/palace_building.png": {
+  "x": 176,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/palace_door_closed.png": {
+  "x": 192,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/palace_pillar_tile.png": {
+  "x": 208,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/palace_training_hall.png": {
+  "x": 224,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/palace_wall_tile.png": {
+  "x": 240,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/palm_tree.png": {
+  "x": 256,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/paper_lantern_lit.png": {
+  "x": 272,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/pebble_pile_rock.png": {
+  "x": 288,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/picnic_bench_prop.png": {
+  "x": 304,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/pillar_tile.png": {
+  "x": 320,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/pine_tree.png": {
+  "x": 336,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/pit_tile.png": {
+  "x": 352,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/player_tent.png": {
+  "x": 368,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/port_training_school.png": {
+  "x": 384,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/pressure_plate.png": {
+  "x": 400,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/pumpkin_patch_ripe.png": {
+  "x": 416,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/purple_mushroom_patch.png": {
+  "x": 432,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/rare_flower_bush.png": {
+  "x": 448,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/reed_clump.png": {
+  "x": 464,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/ruin_building.png": {
+  "x": 480,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/ruin_door_locked.png": {
+  "x": 496,
+  "y": 624,
+  "w": 16,
+  "h": 16
+ },
+ "world/sandstone_rock.png": {
+  "x": 0,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/seaweed_clump.png": {
+  "x": 16,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/secret_wall_door.png": {
+  "x": 32,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/seedling_sprout.png": {
+  "x": 48,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/shelf_counter.png": {
+  "x": 64,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/shop_building.png": {
+  "x": 80,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/shop_counter.png": {
+  "x": 96,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/shrine_building.png": {
+  "x": 112,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/shrine_torii_gate.png": {
+  "x": 128,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/signpost.png": {
+  "x": 144,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/silver_ore_node_rock.png": {
+  "x": 160,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/small_rock.png": {
+  "x": 176,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/snow_lodge_house.png": {
+  "x": 192,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/snow_lodge_wall_tile.png": {
+  "x": 208,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/snow_pine_tree.png": {
+  "x": 224,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/snow_rock.png": {
+  "x": 240,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/snow_training_school.png": {
+  "x": 256,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/snowberry_bush.png": {
+  "x": 272,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/spider_web_prop.png": {
+  "x": 288,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/spike_trap.png": {
+  "x": 304,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/stalactite.png": {
+  "x": 320,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/stalagmite.png": {
+  "x": 336,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/star_metal_ore_node_rock.png": {
+  "x": 352,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/starter_tent_house.png": {
+  "x": 368,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/statue_prop.png": {
+  "x": 384,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/stone_cottage_house.png": {
+  "x": 400,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/stone_dungeon_door_locked.png": {
+  "x": 416,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/stone_fence_horizontal.png": {
+  "x": 432,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/stone_wall_tile.png": {
+  "x": 448,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/street_lamp_lit.png": {
+  "x": 464,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/street_lamp_unlit.png": {
+  "x": 480,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/tea_house_building.png": {
+  "x": 496,
+  "y": 640,
+  "w": 16,
+  "h": 16
+ },
+ "world/temple_building.png": {
+  "x": 0,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/torch_prop.png": {
+  "x": 16,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/tower_building.png": {
+  "x": 32,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/training_school_signpost.png": {
+  "x": 48,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/treasure_chest_closed.png": {
+  "x": 64,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/treasure_chest_open.png": {
+  "x": 80,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/tree_sapling.png": {
+  "x": 96,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/tree_stump.png": {
+  "x": 112,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/village_cottage_house.png": {
+  "x": 128,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/village_training_school.png": {
+  "x": 144,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/vine_bush.png": {
+  "x": 160,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/well_map_prop.png": {
+  "x": 176,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/wheat_crop_ripe.png": {
+  "x": 192,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/willow_tree.png": {
+  "x": 208,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/window_curtain_flower_tile.png": {
+  "x": 224,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/window_tile.png": {
+  "x": 240,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/wood_wall_tile.png": {
+  "x": 256,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/wooden_cabin_house.png": {
+  "x": 272,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/wooden_door_closed.png": {
+  "x": 288,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/wooden_door_open.png": {
+  "x": 304,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/wooden_fence_corner.png": {
+  "x": 320,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/wooden_fence_horizontal.png": {
+  "x": 336,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/wooden_fence_vertical.png": {
+  "x": 352,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/wooden_gate_closed.png": {
+  "x": 368,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ },
+ "world/wooden_gate_open.png": {
+  "x": 384,
+  "y": 656,
+  "w": 16,
+  "h": 16
+ }
+}
